@@ -3,7 +3,7 @@ import './App.css'
 import {Route, BrowserRouter as Router ,Routes} from 'react-router-dom'
 import LandingPage from './pages/landing'
 import Authentication from './pages/authentication'
-import { AuthProvider } from './contexts/AuthContext';
+import { AuthProvider } from './contexts/authContext';
 import VideoMeetConponent from './pages/videoMeet.jsx'
 import HomeComponent from './pages/home.jsx'
 import History from './pages/history.jsx'
